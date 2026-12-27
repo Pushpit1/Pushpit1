@@ -50,7 +50,7 @@ viewBox="0 0 560 270">
           font-family="Arial, sans-serif"
           font-size="14"
           text-anchor="end">
-          51.2%
+          50.3%
         </text>
 
         <rect
@@ -65,7 +65,7 @@ viewBox="0 0 560 270">
         <rect
           x="35"
           y="96"
-          width="250.65"
+          width="246.46"
           height="7"
           rx="3.5"
           fill="#EF93C4"
@@ -87,7 +87,7 @@ viewBox="0 0 560 270">
           font-family="Arial, sans-serif"
           font-size="14"
           text-anchor="end">
-          28.2%
+          27.7%
         </text>
 
         <rect
@@ -102,7 +102,7 @@ viewBox="0 0 560 270">
         <rect
           x="35"
           y="124"
-          width="137.94"
+          width="135.64"
           height="7"
           rx="3.5"
           fill="#EF93C4"
@@ -139,7 +139,7 @@ viewBox="0 0 560 270">
         <rect
           x="35"
           y="152"
-          width="41.59"
+          width="41.81"
           height="7"
           rx="3.5"
           fill="#EF93C4"
@@ -161,7 +161,7 @@ viewBox="0 0 560 270">
           font-family="Arial, sans-serif"
           font-size="14"
           text-anchor="end">
-          5.3%
+          5.5%
         </text>
 
         <rect
@@ -176,7 +176,7 @@ viewBox="0 0 560 270">
         <rect
           x="35"
           y="180"
-          width="26.13"
+          width="26.72"
           height="7"
           rx="3.5"
           fill="#EF93C4"
@@ -185,43 +185,6 @@ viewBox="0 0 560 270">
         <text
           x="35"
           y="200"
-          fill="#F8BBD0"
-          font-family="Arial, sans-serif"
-          font-size="14">
-          Go
-        </text>
-
-        <text
-          x="525"
-          y="200"
-          fill="white"
-          font-family="Arial, sans-serif"
-          font-size="14"
-          text-anchor="end">
-          3.9%
-        </text>
-
-        <rect
-          x="35"
-          y="208"
-          width="490"
-          height="7"
-          rx="3.5"
-          fill="#33232E"
-        />
-
-        <rect
-          x="35"
-          y="208"
-          width="19.00"
-          height="7"
-          rx="3.5"
-          fill="#EF93C4"
-        />
-        
-        <text
-          x="35"
-          y="228"
           fill="#F8BBD0"
           font-family="Arial, sans-serif"
           font-size="14">
@@ -230,12 +193,49 @@ viewBox="0 0 560 270">
 
         <text
           x="525"
+          y="200"
+          fill="white"
+          font-family="Arial, sans-serif"
+          font-size="14"
+          text-anchor="end">
+          4.2%
+        </text>
+
+        <rect
+          x="35"
+          y="208"
+          width="490"
+          height="7"
+          rx="3.5"
+          fill="#33232E"
+        />
+
+        <rect
+          x="35"
+          y="208"
+          width="20.70"
+          height="7"
+          rx="3.5"
+          fill="#EF93C4"
+        />
+        
+        <text
+          x="35"
+          y="228"
+          fill="#F8BBD0"
+          font-family="Arial, sans-serif"
+          font-size="14">
+          Go
+        </text>
+
+        <text
+          x="525"
           y="228"
           fill="white"
           font-family="Arial, sans-serif"
           font-size="14"
           text-anchor="end">
-          3.0%
+          3.8%
         </text>
 
         <rect
@@ -250,7 +250,7 @@ viewBox="0 0 560 270">
         <rect
           x="35"
           y="236"
-          width="14.70"
+          width="18.68"
           height="7"
           rx="3.5"
           fill="#EF93C4"
